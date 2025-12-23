@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин "ТехноМир" | Главная</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-laptop"></i>
+                    <h1>ТехноМир</h1>
+                </div>
+                
+                <nav class="nav-desktop">
+                    <a href="#">Главная</a>
+                    <a href="#">Каталог</a>
+                    <a href="#">Акции</a>
+                    <a href="#">О нас</a>
+                    <a href="#">Контакты</a>
+                </nav>
+                
+                <button class="mobile-menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="header-actions">
+                    <i class="fas fa-search" title="Поиск"></i>
+                    <i class="fas fa-shopping-cart" title="Корзина"></i>
+                    <i class="fas fa-user" title="Профиль"></i>
+                </div>
+            </div>
+            
+            <nav class="nav-mobile" id="mobileMenu">
+                <a href="#">Главная</a>
+                <a href="#">Каталог</a>
+                <a href="#">Акции</a>
+                <a href="#">О нас</a>
+                <a href="#">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="container">
+            <h2>Новейшие технологии для вашей жизни</h2>
+            <p>Откройте для себя мир инноваций с нашими последними поступлениями техники. Скидки до 30% на новую коллекцию!</p>
+            <a href="#" class="btn">Смотреть каталог</a>
+        </div>
+    </section>
+
+    <!-- Основное содержимое -->
+    <main class="container">
+        <!-- Категории товаров -->
+        <h2 class="section-title">Популярные категории</h2>
+        <div class="categories">
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <h3>Ноутбуки</h3>
+                <p>Мощные и портативные решения для работы и учебы</p>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Смартфоны</h3>
+                <p>Новейшие модели от ведущих производителей</p>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-headphones"></i>
+                </div>
+                <h3>Аудиотехника</h3>
+                <p>Наушники и колонки для идеального звука</p>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-tv"></i>
+                </div>
+                <h3>Телевизоры</h3>
+                <p>4K и 8K телевизоры с умными функциями</p>
+            </div>
+        </div>
+
+        <!-- Популярные товары -->
+        <h2 class="section-title">Популярные товары</h2>
+        <div class="products">
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <div class="product-info">
+                    <h3>Ноутбук Gaming Pro X</h3>
+                    <p>Мощный игровой ноутбук с RTX 4060</p>
+                    <div class="product-price">89 990 ₽</div>
+                    <button class="btn add-to-cart">В корзину</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="product-info">
+                    <h3>Смартфон Galaxy S24</h3>
+                    <p>Флагманский смартфон с камерой 200 Мп</p>
+                    <div class="product-price">74 990 ₽</div>
+                    <button class="btn add-to-cart">В корзину</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-headphones"></i>
+                </div>
+                <div class="product-info">
+                    <h3>Наушники SoundMax Pro</h3>
+                    <p>Беспроводные наушники с шумоподавлением</p>
+                    <div class="product-price">12 490 ₽</div>
+                    <button class="btn add-to-cart">В корзину</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-tablet-alt"></i>
+                </div>
+                <div class="product-info">
+                    <h3>Планшет TabPad 10"</h3>
+                    <p>Универсальный планшет для всей семьи</p>
+                    <div class="product-price">24 990 ₽</div>
+                    <button class="btn add-to-cart">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Магазин</h3>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Категории</h3>
+                    <ul>
+                        <li><a href="#">Ноутбуки</a></li>
+                        <li><a href="#">Смартфоны</a></li>
+                        <li><a href="#">Аудиотехника</a></li>
+                        <li><a href="#">Телевизоры</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Помощь</h3>
+                    <ul>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Поддержка</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 8-800-123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@technomir.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Техническая, 15</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-21:00, Сб-Вс: 10:00-20:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 Магазин "ТехноМир". Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
